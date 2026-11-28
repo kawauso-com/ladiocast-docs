@@ -3,11 +3,20 @@ import path from 'node:path'
 import matter from 'gray-matter'
 import { defineConfig } from 'vitepress'
 
+// The slugify of VitePress (from @mdit-vue/shared), with the result composed again to NFC: VitePress decomposes a
+// heading to NFKD, which leaves a Japanese voiced kana such as デ as テ plus U+3099, and a link written as typed, in NFC,
+// then never matches that id
+const rControl = /[\u0000-\u001f]/g
+const rSpecial = /[\s~`!@#$%^&*()\-_+=[\]{}|\\;:"'“”‘’<>,.?/]+/g
+const rCombining = /[\u0300-\u036F]/g
+const slugify = (str: string) => str.normalize('NFKD').replace(rCombining, '').replace(rControl, '').replace(rSpecial, '-').replace(/-{2,}/g, '-').replace(/^-+|-+$/g, '').replace(/^(\d)/, '_$1').toLowerCase().normalize('NFC')
+
 export default defineConfig({
   title: 'Ladiocast',
   cleanUrls: true,
   lastUpdated: true,
   srcExclude: ['README.md'],
+  markdown: { anchor: { slugify } },
   head: [['link', { rel: 'icon', href: '/images/Icon.png' }]],
 
   locales: {
