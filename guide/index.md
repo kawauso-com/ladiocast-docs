@@ -12,7 +12,7 @@ Ladiocast is a software running on macOS to stream digital audio such as Interne
 
 - Equipped a 4-in/4-out/4-bus audio mixer, where you can route sound from input devices to output devices flexibly.
 
-- SSL supported.
+- TLS (SSL) connections to Icecast servers and over RTMPS.
 
 - Universal Binary application running on macOS 13 and later.
 

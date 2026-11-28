@@ -2,7 +2,7 @@
 
 ## AppleScript Interface
 
-You can command Ladiocast to read a configuration file and connect to the servers through its AppleScript interface:
+You can command Ladiocast to read a configuration file and connect to the servers through its AppleScript interface. To see all the commands and properties, open Ladiocast in Script Editor with “File” > “Open Dictionary…”.
 
 ```applescript
 tell application "Ladiocast" to open "/Users/username/Desktop/foo.plist"
@@ -28,7 +28,7 @@ tell application "Ladiocast"
 end tell
 ```
 
-As before, they also take the number of a streamer, as numbered in the Streamer menu (`connect 1`), and act on all the streamers without anything (`connect`). A streamer which does not exist is an error (“Invalid index”, -1719, for `streamer 9` or `9`; -1728 when it is in a list), and then nothing is done to the others either. Nothing is done to a streamer of “None”.
+As before, they also take the number of a streamer, as numbered in the Streamer menu (`connect 1`), and act on all the streamers without anything (`connect`). A streamer which does not exist is an error (“Invalid index”, -1719, for `streamer 9` or `9`; -1728 when it is in a list), and then nothing is done to the others either. Nothing is done to a streamer of “None” or “Loopback”.
 
 `connect` and `disconnect` return when the streamers have connected or disconnected, or with the first error when any of them has failed to. What the commands and the “Connect” button ask of a streamer is done one by one in the order it is asked, so a command also waits for what was asked before it. Connecting a connected streamer, or disconnecting a disconnected one, does nothing. While a command waits, the windows are kept updated, but clicks and keys are handled after it returns. Ladiocast handles one command at a time: the commands of other scripts, reading a property and `quit` included, also wait for the command to return, whichever streamer they are for. So a script reads `"connecting"` or `"disconnecting"` as the `status` only while a request of the “Connect” button is being done, or while a streamer waits to connect again after an error.
 
@@ -66,12 +66,12 @@ on disconnected(streamer_index)
 end disconnected
 ```
 
-Load the file with the “Event Handler AppleScript” in the “Events” tab of the streamer window and enter `disconnected` at the “Disconnected with error” field of “Event Handler Name”. When a disconnection due to an error occurs, that AppleScript code performs reconnection repeated three times by 10-second intervals.
+In the “Events” tab of the streamer window, choose the file with “Event Handler AppleScript” > “Choose Script…”, and enter `disconnected` in the “Disconnected with error” field under “Event Handler Names”. When a disconnection due to an error occurs, that AppleScript code performs reconnection repeated three times by 10-second intervals.
 
-The events are “Connected”, “Disconnected” and “Disconnected with error”, each with its field for the handler name. With a handler for “Disconnected with error”, the streamer does not connect again by itself, and the alert of the error is not shown.
+The events are “Connected”, “Disconnected” and “Disconnected with error”, each with its field for the handler name. The handler receives the number of the streamer, and also the message of the event as a second parameter, which for an error is its description and suggestion in two lines. With a handler for “Disconnected with error”, the streamer does not connect again by itself, and the alert of the error is not shown.
 
 ### Notice
 
 While running an AppleScript, no operation from the graphical user interface is executed. The commands of other scripts and the other event handlers wait as well, until it ends.
 
-The whole content of AppleScript is to be executed whenever it is loaded or the streamer window is opened.
+The whole content of AppleScript is to be executed whenever it is chosen or the streamer window is opened, so keep the code outside the handlers short.
