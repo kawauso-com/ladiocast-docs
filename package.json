@@ -12,5 +12,5 @@
     "sync-help": "node scripts/sync-help.mjs"
   },
   "type": "module",
-  "version": "1.2.0"
+  "version": "1.2.1-beta.0"
 }
