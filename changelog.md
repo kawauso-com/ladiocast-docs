@@ -2,6 +2,8 @@
 
 | Version | Topic |
 |:---|:---|
+| 1.2.1-beta.0 | Added Ladiocast Help to the Help menu, which can be searched from the menu. The ReadMe is now part of it. |
+| 1.2.1-beta.0 | Configuration files now include the settings of Shoutcast streamers, which they did not keep before. |
 | 1.2.0 | Released in the Mac App Store. |
 | 1.2.0-beta.4 | Icecast, Shoutcast and RTMP streamers now connect again once, 5 seconds after a connection ends with an error, and show the alert only when that fails. The Connect button stays on while waiting, and clicking it gives the wait up. A streamer with an event handler for "Disconnected with error" calls the handler instead, as before. Icecast and Shoutcast streamers no longer reconnect by themselves right away. When the Connect button is clicked again while connecting, only the last click shows how it ends. |
 | 1.2.0-beta.3 | Icecast and Shoutcast streamers now send the Song Info to the server on a connection of its own, so the audio goes on while the server answers. Icecast Streamer no longer stays connecting to Icecast 2.5, and the Song Info set before connecting now shows on Ogg Vorbis streams as well. |
