@@ -31,6 +31,14 @@ If Ladiocast shows "Failed to connect" when you connect to a server over TLS, ch
 
 An `rtmps://` connection is encrypted, but Ladiocast does not verify the server certificate yet, so a certificate problem does not cause a failure. If it fails, check the URL and the port that your service gave you.
 
+## The Loopback device is silent
+
+The application receiving the audio must be allowed to record the system audio. See [Loopback Streamer](/guide/usage#loopback-streamer).
+
+## “Failed to start the audio device”
+
+When an audio device cannot be started, Ladiocast sets that input or output to “No Device” and shows this alert. Check the device, for example that it is connected and not used exclusively by another application, and choose it again in the Mixer window.
+
 ## Reporting problems
 
-Run Console(`/Applications/Utilities/Console.app`) and see if Ladiocast writes any messages. Report problems with that you found to my mail address, or as the blog's comment.
+Open Console (in `/Applications/Utilities/`), start streaming, and look for the messages of Ladiocast. Then report the problem with what you found; see [Feedback](/feedback).

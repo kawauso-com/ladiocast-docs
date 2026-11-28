@@ -1,6 +1,6 @@
 # Included libraries
 
-Ladiocast uses the following libraries (their `COPYING` files are in the folders under `Ladiocast.app/Contents/Resources/LibraryCopyings/`):
+Ladiocast uses the following libraries. Their `COPYING` files are in the folders under `Ladiocast.app/Contents/Resources/LibraryCopyings/`. To see them, Control-click Ladiocast in Finder, choose “Show Package Contents”, and open `Contents/Resources/LibraryCopyings`. The license of Ladiocast itself is `Contents/Resources/Copying.txt`.
 
 libshout  
 [https://www.icecast.org/](http://www.icecast.org/)
@@ -16,3 +16,6 @@ lame
 
 librtmp  
 <https://rtmpdump.mplayerhq.hu/>
+
+LibreSSL  
+<https://www.libressl.org/>
