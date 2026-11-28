@@ -8,7 +8,8 @@
     "dev": "vitepress dev",
     "build": "vitepress build",
     "preview": "vitepress preview",
-    "update": "npx npm-check-updates --interactive"
+    "update": "npx npm-check-updates --interactive",
+    "sync-help": "node scripts/sync-help.mjs"
   },
   "type": "module",
   "version": "1.2.0"
