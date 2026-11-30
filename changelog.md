@@ -2,6 +2,7 @@
 
 | Version | Topic |
 |:---|:---|
+| 1.2.1 | Released in the Mac App Store. |
 | 1.2.1-beta.0 | Added Ladiocast Help to the Help menu, which can be searched from the menu. The ReadMe is now part of it. |
 | 1.2.1-beta.0 | Configuration files now include the settings of Shoutcast streamers, which they did not keep before. |
 | 1.2.0 | Released in the Mac App Store. |

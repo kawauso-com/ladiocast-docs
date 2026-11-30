@@ -1,6 +1,6 @@
 # Testing
 
-Ladiocast 1.2.1 is in beta. Ladiocast Help is now in the Help menu of the app, and configuration files now keep the settings of Shoutcast streamers. See the [blog post](/blog/ladiocast-1.2.1-beta.0-released) for the changes to try. Ladiocast 1.2.0 stays available on the Mac App Store. A test version may have unfinished features, and you may run into bugs. Thank you for helping to test it.
+The beta testing of Ladiocast 1.2.1 has finished, and Ladiocast 1.2.1 is available on the Mac App Store. Thank you to everyone who helped to test it. No test is open right now. When the next test starts, it will be announced on the [blog](/blog/) and the instructions below will apply. A test version may have unfinished features, and you may run into bugs.
 
 ## Requirements
 
