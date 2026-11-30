@@ -18,7 +18,7 @@ TestFlightのビルドをテストしている場合は、代わりにTestFlight
 
 それ以外の不具合、動作に関する質問、機能の要望は[Issueを作成](https://github.com/kawauso-com/ladiocast-docs/issues/new/choose)してください。同じ内容がすでに報告されていないか、先に[既存のIssue](https://github.com/kawauso-com/ladiocast-docs/issues)をご確認いただくと助かります。
 
-投稿の前に、コンソールでLadiocastのメッセージを確認する方法を[エラー等の対処](/ja/guide/troubleshooting)で確認してください。
+投稿の前に、コンソールでLadiocastのメッセージを確認する方法を[うまくいかないとき](/ja/guide/troubleshooting)で確認してください。
 
 ::: warning
 Issueは公開されます。パスワード、ストリームキー、公開したくないサーバーアドレスは貼り付けないでください。

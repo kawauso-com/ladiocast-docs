@@ -35,10 +35,17 @@ export default defineConfig({
           {
             text: 'Guide',
             items: [
+              // the pages synced from the help book by scripts/sync-help.ts, in the order of its index
               { text: 'What is Ladiocast?', link: '/guide/' },
-              { text: 'How to use', link: '/guide/usage' },
+              { text: 'Mix audio', link: '/guide/mixer' },
+              { text: 'Streamers', link: '/guide/streamers' },
+              { text: 'Icecast and SHOUTcast streamers', link: '/guide/icecast-shoutcast' },
+              { text: 'RTMP streamer', link: '/guide/rtmp' },
+              { text: 'Loopback streamer', link: '/guide/loopback' },
+              { text: 'Save and open settings', link: '/guide/configurations' },
+              { text: 'Preferences', link: '/guide/preferences' },
               { text: 'AppleScript', link: '/guide/applescript' },
-              { text: 'In error cases', link: '/guide/troubleshooting' },
+              { text: 'If something goes wrong', link: '/guide/troubleshooting' },
             ],
           },
           {
@@ -79,10 +86,17 @@ export default defineConfig({
           {
             text: 'ガイド',
             items: [
+              // the pages synced from the help book by scripts/sync-help.ts, in the order of its index
               { text: 'Ladiocastとは', link: '/ja/guide/' },
-              { text: '使用方法', link: '/ja/guide/usage' },
+              { text: '音声をミックスする', link: '/ja/guide/mixer' },
+              { text: 'ストリーマー', link: '/ja/guide/streamers' },
+              { text: 'IcecastとSHOUTcastのストリーマー', link: '/ja/guide/icecast-shoutcast' },
+              { text: 'RTMPストリーマー', link: '/ja/guide/rtmp' },
+              { text: 'Loopbackストリーマー', link: '/ja/guide/loopback' },
+              { text: '設定を保存する・開く', link: '/ja/guide/configurations' },
+              { text: '設定(環境設定)', link: '/ja/guide/preferences' },
               { text: 'AppleScript', link: '/ja/guide/applescript' },
-              { text: 'エラー等の対処', link: '/ja/guide/troubleshooting' },
+              { text: 'うまくいかないとき', link: '/ja/guide/troubleshooting' },
             ],
           },
           {

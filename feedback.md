@@ -18,7 +18,7 @@ If you are testing a TestFlight build, send feedback from TestFlight ("Send Beta
 
 For other problems, questions about behavior and feature requests, please [open an issue](https://github.com/kawauso-com/ladiocast-docs/issues/new/choose). You can browse the [existing issues](https://github.com/kawauso-com/ladiocast-docs/issues) first to see if yours has already been reported.
 
-Before posting, please see [In error cases](/guide/troubleshooting) for how to check Console for messages from Ladiocast.
+Before posting, please see [If something goes wrong](/guide/troubleshooting) for how to check Console for messages from Ladiocast.
 
 ::: warning
 Issues are public. Do not paste passwords, stream keys or server addresses you want to keep private.
