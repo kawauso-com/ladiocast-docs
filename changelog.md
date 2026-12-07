@@ -2,6 +2,11 @@
 
 | Version | Topic |
 |:---|:---|
+| 1.3.0-beta.0 | RTMP Streamer can now replace the still image while connected with one. Clearing the image ("None"), Video Quality and Video Resolution remain unavailable until disconnected, and a still image cannot be set while connected without one. |
+| 1.3.0-beta.0 | Added the "update still image" command to AppleScript to set or clear (with missing value) the still image of specified RTMP streamers, or replace it while connected with one. It returns after the image is read, and returns any error to the script instead of showing an alert. |
+| 1.3.0-beta.0 | Added the "update metadata song" command to AppleScript to set the song information of specified Icecast and SHOUTcast streamers. The previous "metadata song" property still works for all the streamers for compatibility. |
+| 1.3.0-beta.0 | Added "mixer", "audio input" and "audio output" to AppleScript to read and set the slider levels of the four inputs and four outputs, and the gains of the four inputs. Fixed the "version" property of the application in AppleScript as well. |
+| 1.3.0-beta.0 | Removed the unused "Page Setup…" and "Print…" items from the File menu. |
 | 1.2.1 | Released in the Mac App Store. |
 | 1.2.1-beta.0 | Added Ladiocast Help to the Help menu, which can be searched from the menu. The ReadMe is now part of it. |
 | 1.2.1-beta.0 | Configuration files now include the settings of Shoutcast streamers, which they did not keep before. |
