@@ -1,6 +1,6 @@
 # Testing
 
-Ladiocast 1.3.0 is in beta. RTMP Streamer can now replace its still image while connected, and AppleScript can now control mixer levels and input gains as well as update the song information and still image of specific streamers. See the [blog post](/blog/ladiocast-1.3.0-beta.0-released) for the changes to try. Ladiocast 1.2.1 stays available on the Mac App Store. A test version may have unfinished features, and you may run into bugs. Thank you for helping to test it.
+Ladiocast 1.3.0 is in beta. The Mixer window now has peak hold displays next to its output meters, RTMP Streamer can replace its still image while connected, and AppleScript can control mixer levels and input gains as well as update the song information and still image of specific streamers. See the [blog post](/blog/ladiocast-1.3.0-beta.1-released) for the changes to try. Ladiocast 1.2.1 stays available on the Mac App Store. A test version may have unfinished features, and you may run into bugs. Thank you for helping to test it.
 
 ## Requirements
 
