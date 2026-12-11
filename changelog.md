@@ -2,6 +2,7 @@
 
 | Version | Topic |
 |:---|:---|
+| 1.3.0-beta.2 | Updated the libmp3lame library to version 4.1. |
 | 1.3.0-beta.1 | Added peak hold displays next to the output meters in the Mixer window. Each display holds the highest peak level in dB, turns red when it reaches 0 dB or higher, and resets when clicked. |
 | 1.3.0-beta.1 | Updated the LibreSSL library to version 4.4.1. |
 | 1.3.0-beta.0 | RTMP Streamer can now replace the still image while connected with one. Clearing the image ("None"), Video Quality and Video Resolution remain unavailable until disconnected, and a still image cannot be set while connected without one. |
