@@ -2,6 +2,7 @@
 
 | Version | Topic |
 |:---|:---|
+| 1.3.0 | Released in the Mac App Store. |
 | 1.3.0-beta.2 | Updated the libmp3lame library to version 4.1. |
 | 1.3.0-beta.1 | Added peak hold displays next to the output meters in the Mixer window. Each display holds the highest peak level in dB, turns red when it reaches 0 dB or higher, and resets when clicked. |
 | 1.3.0-beta.1 | Updated the LibreSSL library to version 4.4.1. |
